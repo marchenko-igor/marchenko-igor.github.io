@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Игорь Марченко — DevOps-инженер</title>
+<meta name="description" content="DevOps-инженер: Kubernetes, OpenStack, Terraform, Ansible, GitLab CI, Vault. DevOps Engineer CV.">
+<meta name="author" content="Igor Marchenko">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Igor Marchenko — DevOps Engineer">
+<meta property="og:description" content="Kubernetes · OpenStack · Terraform · Ansible · GitLab CI · Vault">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Before first paint: language (?lang= / saved / browser) and theme (saved / system)
+  (function () {
+    var r = document.documentElement, q = new URLSearchParams(location.search);
+    var lang = q.get('lang') || localStorage.getItem('lang') ||
+      ((navigator.language || 'ru').toLowerCase().indexOf('ru') === 0 ? 'ru' : 'en');
+    if (lang !== 'ru' && lang !== 'en') lang = 'ru';
+    r.dataset.lang = lang; r.lang = lang;
+    var theme = q.get('theme') || localStorage.getItem('theme') ||
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    if (theme === 'dark') r.classList.add('dark');
+  })();
+</script>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1><span lang="ru">Игорь Марченко</span><span lang="en">Igor Marchenko</span></h1>
+    <div class="role"><span lang="ru">DevOps-инженер</span><span lang="en">DevOps Engineer</span></div>
+    <div class="stack">Kubernetes · OpenStack · Terraform · Ansible · GitLab CI · Vault</div>
+  </div>
+  <div class="side">
+    <a class="link" href="https://www.linkedin.com/in/igor-marchenko-4585143b4/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      linkedin.com/in/igor-marchenko-4585143b4
+    </a>
+    <span class="where"><span lang="ru">Удалённо или релокация</span><span lang="en">Remote or relocation</span></span>
+    <div class="controls">
+      <a class="btn primary" lang="ru" href="Igor_Marchenko_DevOps_CV_RU.pdf" download>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>PDF</a>
+      <a class="btn primary" lang="en" href="Igor_Marchenko_DevOps_CV_EN.pdf" download>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>PDF</a>
+      <button class="btn" id="lang-btn" type="button" title="Language / Язык"><span lang="ru">EN</span><span lang="en">RU</span></button>
+      <button class="btn" id="theme-btn" type="button" title="Тема / Theme" aria-label="Тема / Theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2v16a8 8 0 0 1 0-16z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section>
+  <h2><span lang="ru">Обо мне</span><span lang="en">Profile</span></h2>
+  <p lang="ru">DevOps-инженер в платформенной команде из 6 человек в X5 Tech — технологической компании крупнейшего продуктового ретейлера России. Вместе с командой эксплуатируем и развиваем ~100 Kubernetes-кластеров на частном облаке OpenStack для 40+ групп бизнес-проектов: готовим окружения через Terraform и Ansible, строим CI/CD в GitLab, ставим и сопровождаем Vault, Envoy Gateway и другие компоненты. Люблю наводить порядок: вместе с командой свели разовые конфигурации к единому Terraform-шаблону и единообразному CI/CD во всех проектах, переносил живые проекты без простоя, закрывал требования аудитов ИБ. Больше 10 лет в IT, начинал с сетей и межсетевых экранов. В работе пользуюсь ИИ-ассистентами и проверяю результат.</p>
+  <p lang="en">DevOps engineer on a 6-person platform team at X5 Tech, the technology arm of Russia’s largest food retailer. Together with the team, we run and evolve ~100 Kubernetes clusters on an OpenStack private cloud for 40+ groups of business projects: we provision environments with Terraform and Ansible, build CI/CD in GitLab, and deploy and maintain Vault, Envoy Gateway and other components. I like bringing order: with the team we replaced one-off configurations with a single Terraform template and uniform CI/CD across all projects. I have migrated live projects without downtime and closed security audit findings. 10+ years in IT, starting with networks and firewalls. I use AI assistants at work and verify their output.</p>
+</section>
+
+<section>
+  <h2><span lang="ru">Результаты в цифрах</span><span lang="en">Impact in numbers</span></h2>
+  <div class="impact">
+    <div><b><span lang="ru">1 день → 2 ч</span><span lang="en">1 day → 2 h</span></b><span lang="ru">выдача готового к работе окружения под ключ</span><span lang="en">end-to-end delivery of a ready-to-use environment</span></div>
+    <div><b>30+</b><span lang="ru">Kubernetes-кластеров (HA, автомасштабирование) создал или перенёс лично через Terraform</span><span lang="en">Kubernetes clusters (HA, autoscaling) provisioned or migrated personally with Terraform</span></div>
+    <div><b>40+</b><span lang="ru">групп бизнес-проектов с единообразной конфигурацией CI/CD</span><span lang="en">business project groups with uniform CI/CD configuration</span></div>
+    <div><b><span lang="ru">0 простоя</span><span lang="en">0 downtime</span></b><span lang="ru">обычный итог переноса проекта в частное облако</span><span lang="en">typical result of moving a project to the private cloud</span></div>
+  </div>
+</section>
+
+<section>
+  <h2><span lang="ru">Навыки</span><span lang="en">Skills</span></h2>
+  <dl class="skills">
+    <dt>Kubernetes</dt>
+    <dd><span class="chip">Kubernetes <i lang="ru">~100 кластеров</i><i lang="en">~100 clusters</i></span><span class="chip">Helm</span><span class="chip">Envoy Gateway</span><span class="chip">NGINX Ingress</span><span class="chip">cert-manager</span><span class="chip">CSI S3</span><span class="chip">Rancher</span></dd>
+
+    <dt><span lang="ru">Инфраструктура как код</span><span lang="en">Infrastructure as Code</span></dt>
+    <dd><span class="chip">Terraform <i lang="ru">шаблоны окружений, OpenStack</i><i lang="en">environment templates, OpenStack</i></span><span class="chip">Ansible</span><span class="chip">Packer</span></dd>
+
+    <dt>CI/CD</dt>
+    <dd><span class="chip">GitLab CI <i>include, rules</i></span><span class="chip">Docker</span><span class="chip">Artifactory</span><span class="chip">SonarQube</span><span class="chip">Git</span></dd>
+
+    <dt><span lang="ru">Облака и виртуализация</span><span lang="en">Cloud and virtualization</span></dt>
+    <dd><span class="chip">OpenStack <i lang="ru">ежедневно</i><i lang="en">daily</i></span><span class="chip">Proxmox</span><span class="chip">AWS <i lang="ru">учебные стенды</i><i lang="en">labs</i></span><span class="chip">GCP <i lang="ru">учебные стенды</i><i lang="en">labs</i></span><span class="chip">Hyper-V</span></dd>
+
+    <dt><span lang="ru">Безопасность</span><span lang="en">Security</span></dt>
+    <dd><span class="chip">HashiCorp Vault</span><span class="chip">TLS / PKI</span><span class="chip">Trivy</span><span class="chip">Trivy Operator</span><span class="chip">DevSecOps</span><span class="chip"><span lang="ru">межсетевые экраны</span><span lang="en">firewalls</span></span><span class="chip">VPN</span></dd>
+
+    <dt><span lang="ru">Мониторинг</span><span lang="en">Observability</span></dt>
+    <dd><span class="chip">Grafana Alloy</span><span class="chip">Grafana</span><span class="chip">Loki</span><span class="chip">Alertmanager</span><span class="chip">kube-state-metrics</span></dd>
+
+    <dt><span lang="ru">Сервисы и данные</span><span lang="en">Services and data</span></dt>
+    <dd><span class="chip">Redpanda</span><span class="chip">Apache Kafka</span><span class="chip">Airflow</span><span class="chip">Redis</span><span class="chip">PostgreSQL</span><span class="chip">PgBouncer</span></dd>
+
+    <dt><span lang="ru">Системы и сети</span><span lang="en">Systems and network</span></dt>
+    <dd><span class="chip">Linux</span><span class="chip">Bash</span><span class="chip">Python</span><span class="chip">DNS / PowerDNS</span><span class="chip"><span lang="ru">балансировщики</span><span lang="en">load balancing</span></span></dd>
+  </dl>
+</section>
+
+<section>
+  <h2><span lang="ru">Опыт</span><span lang="en">Experience</span></h2>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-title"><span lang="ru">Инженер инфраструктуры и автоматизации (DevOps)</span><span lang="en">Infrastructure &amp; Automation Engineer (DevOps)</span></span> <span class="job-org"><span lang="ru">· X5 Tech, Москва</span><span lang="en">· X5 Tech, Moscow</span></span></div>
+      <div class="job-dates"><span lang="ru">апрель 2023 — н. в.</span><span lang="en">Apr 2023 – Present</span></div>
+    </div>
+    <div class="job-context"><span lang="ru">Платформенная команда из 6 человек · ~100 Kubernetes-кластеров · 40+ групп бизнес-проектов · 2–5 окружений на проект · OpenStack</span><span lang="en">Platform team of 6 · ~100 Kubernetes clusters · 40+ business project groups · 2–5 environments per project · OpenStack</span></div>
+
+    <div class="sub"><span lang="ru">Kubernetes и инфраструктура как код (OpenStack)</span><span lang="en">Kubernetes and Infrastructure as Code (OpenStack)</span></div>
+    <ul>
+      <li lang="ru">В команде разработали Terraform-шаблон для Kubernetes-окружений. Выдача окружения под ключ сократилась с ~1 дня до 2 часов: кластер, балансировщики, DNS, floating IP, PostgreSQL, cert-manager, Envoy Gateway и агенты мониторинга. Все кластеры теперь строятся по единому отказоустойчивому стандарту, разовых конфигураций с одной нодой больше нет.</li>
+      <li lang="en">With the team, built a Terraform template for Kubernetes environments. End-to-end environment delivery dropped from ~1 day to 2 hours: cluster, load balancers, DNS, floating IPs, PostgreSQL, cert-manager, Envoy Gateway and monitoring agents. All clusters now follow one HA standard, with no more one-off single-node setups.</li>
+      <li lang="ru">Дорабатывал Terraform-шаблон: DNS, балансировщик, PostgreSQL с PgBouncer и Kubernetes теперь поддерживают несколько баз данных и кластеров на проект. Новое окружение — это tfvars на ~10 минут.</li>
+      <li lang="en">Extended the Terraform template: DNS, load balancer, PostgreSQL with PgBouncer and Kubernetes now support multiple databases and clusters per project. A new environment is a ~10-minute tfvars file.</li>
+      <li lang="ru">Участвовал в разработке базового набора компонентов, который ставится в каждый кластер (Envoy Gateway, Grafana Alloy, kube-state-metrics, интеграция с Vault, CSI S3).</li>
+      <li lang="en">Contributed to the baseline add-on set installed in every cluster (Envoy Gateway, Grafana Alloy, kube-state-metrics, Vault integration, CSI S3).</li>
+    </ul>
+
+    <div class="sub"><span lang="ru">Безопасность инфраструктуры</span><span lang="en">Infrastructure security</span></div>
+    <ul>
+      <li lang="ru">Перенёс пароли и секреты из переменных GitLab CI в Vault и встроил получение секретов из Vault в сборку и деплой проектов во всех обслуживаемых группах; дорабатывал стандартный компонент интеграции кластеров с Vault.</li>
+      <li lang="en">Moved passwords and secrets from GitLab CI variables to Vault and built Vault secret retrieval into build and deploy for projects in all supported groups; improved the standard cluster-to-Vault integration component.</li>
+      <li lang="ru">Вместе с командой перевёл TLS-сертификаты с ручных заявок в УЦ через доставку из Vault на автоматический выпуск в cert-manager.</li>
+      <li lang="en">With the team, moved TLS certificates from manual CA requests, through Vault-based delivery, to automated issuance with cert-manager.</li>
+      <li lang="ru">Закрывал требования аудитов ИБ: обновлял или заменял ВМ, кластеры и сервисные приложения. Проверки безопасности на двух уровнях: централизованные сканы (DevSecOps) подключил к репозиториям обслуживаемых групп через общие шаблоны CI/CD, а Trivy Operator ставится в каждый кластер через Terraform-шаблон.</li>
+      <li lang="en">Closed security audit findings by upgrading or replacing VMs, clusters and service applications. Security checks run on two levels: I connected centralized scans (DevSecOps) to the repositories of supported groups through shared CI/CD templates, and Trivy Operator is installed in every cluster through the Terraform template.</li>
+    </ul>
+
+    <div class="sub"><span lang="ru">Эксплуатация продуктовых окружений</span><span lang="en">Product environments</span></div>
+    <ul>
+      <li lang="ru">Помогаю командам разработки с выкатками, настройкой окружений и блокерами примерно на каждом третьем релизе. Сопровождаю большинство из 40+ групп проектов команды, часть поднимал с нуля под ключ: Terraform, репозитории, CI/CD, production и нагрузочный стенд.</li>
+      <li lang="en">Help development teams with deployments, environment setup and blockers on roughly every third release. Support most of the team’s 40+ project groups and built some end to end: Terraform, repositories, CI/CD, production and load-testing environments.</li>
+      <li lang="ru">Разворачивал сервисы в Kubernetes: Redpanda с нуля (production, Kafka API), Apache Kafka из Helm-чарта с настройкой под требования разработки, Airflow (нашёл и исправил в PVC причину падения DAG-джобов).</li>
+      <li lang="en">Deployed services on Kubernetes: Redpanda from scratch (production, Kafka API), Apache Kafka from a Helm chart tuned to developer requirements, and Airflow (traced failing DAG jobs to the PVC setup and fixed it).</li>
+    </ul>
+
+    <div class="sub">CI/CD</div>
+    <ul>
+      <li lang="ru">Один из основных разработчиков общего шаблонного проекта GitLab CI. Он распространяется форками на каждый поддерживаемый проект, поэтому конфигурация CI/CD во всех обслуживаемых проектах единообразна. Исправил ненадёжные правила (rules), добавил окружения помимо dev/stage/prod, встроил секреты из Vault в сборку и деплой.</li>
+      <li lang="en">One of the main developers of the shared GitLab CI template project. It is distributed by forks to every supported project, so CI/CD configuration is uniform across all of them. Fixed unreliable rules, added environments beyond dev/stage/prod, and built Vault secrets into build and deploy.</li>
+      <li lang="ru">Перевёл образы для CI/CD на внутренний Artifactory (проксирование registry или сборка в пайплайне), настроил автоочистку образов и подключил SonarQube.</li>
+      <li lang="en">Moved CI/CD images to the internal Artifactory (proxied registries or in-pipeline builds), set up automatic image cleanup and connected SonarQube.</li>
+    </ul>
+
+    <div class="sub"><span lang="ru">Миграции и переезды</span><span lang="en">Migrations</span></div>
+    <ul>
+      <li lang="ru">Перенёс ~10 проектов из Rancher и self-managed кластеров в частное облако. Новое окружение поднимал параллельно через CI/CD и восстанавливал базы данных, обычно без простоя для пользователей.</li>
+      <li lang="en">Migrated ~10 projects from Rancher and self-managed clusters to the private cloud, bringing up the new environment in parallel through CI/CD and restoring databases, usually with no downtime for users.</li>
+      <li lang="ru">Участвовал в переезде всех 40+ групп проектов команды в новый дата-центр. Инфраструктура уже была описана в Terraform, поэтому переезд свёлся к развёртыванию заново и переключению, без ручного переноса.</li>
+      <li lang="en">Took part in moving all of the team’s 40+ project groups to a new data center. The infrastructure was already described in Terraform, so the move came down to redeploying and switching over, with no manual transfer.</li>
+      <li lang="ru">Перевёл 15+ кластеров с NGINX Ingress на Envoy Gateway в ночные окна по 10–15 минут.</li>
+      <li lang="en">Moved 15+ clusters from NGINX Ingress to Envoy Gateway in 10–15-minute off-hours windows.</li>
+    </ul>
+
+    <div class="sub"><span lang="ru">Команда и эксплуатация</span><span lang="en">Team and operations</span></div>
+    <ul>
+      <li lang="ru">Вводил в процессы нового руководителя направления и двух senior-инженеров. Периодически ревьюю MR коллег.</li>
+      <li lang="en">Onboarded a new head of department and two senior engineers into team processes. Review colleagues’ merge requests from time to time.</li>
+      <li lang="ru">Подключал кластеры к централизованной платформе мониторинга (Grafana Alloy, дашборды, правила Alertmanager). Работал с отчётами Trivy: оптимизировал устаревшие Docker-образы.</li>
+      <li lang="en">Connected clusters to the centralized monitoring platform (Grafana Alloy, dashboards, Alertmanager rules). Worked with Trivy reports to optimize outdated Docker images.</li>
+      <li lang="ru">До перехода на платформенные задачи в июле 2024 года с нуля написал Ansible-плейбук, который из CI разворачивает GitLab Runner на ВМ (~1 час → 3–5 минут).</li>
+      <li lang="en">Before moving to platform work in July 2024, wrote from scratch an Ansible playbook that deploys GitLab Runner on VMs from CI (~1 hour → 3–5 minutes).</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-title"><span lang="ru">Консультант поддержки (L2)</span><span lang="en">Application Support Consultant (L2)</span></span> <span class="job-org"><span lang="ru">· X5 Tech, Москва</span><span lang="en">· X5 Tech, Moscow</span></span></div>
+      <div class="job-dates"><span lang="ru">май 2020 — март 2023</span><span lang="en">May 2020 – Mar 2023</span></div>
+    </div>
+    <ul>
+      <li lang="ru">Отвечал за ночной батч системы прогнозирования и пополнения JDA для торговых сетей X5 — бизнес-критичный процесс, от которого зависят заказы магазинов. Разбирал и устранял сбои: исправлял данные в PostgreSQL и Oracle, перезапускал джобы по SSH, менял расписание в cron.</li>
+      <li lang="en">Owned the nightly batch of the JDA forecasting and replenishment system for X5 retail chains, a business-critical process that store orders depend on. Investigated and fixed failures: PostgreSQL and Oracle data fixes, job restarts over SSH, cron schedule changes.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-title"><span lang="ru">Системный администратор</span><span lang="en">System Administrator</span></span> <span class="job-org"><span lang="ru">· ПК «Техпромсинтез», Сергиев Посад</span><span lang="en">· PK Tekhpromsintez, Sergiev Posad</span></span></div>
+      <div class="job-dates"><span lang="ru">февраль 2016 — май 2020</span><span lang="en">Feb 2016 – May 2020</span></div>
+    </div>
+    <ul>
+      <li lang="ru">Сопровождал Windows-инфраструктуру (~30 серверов, ~150 рабочих мест, Active Directory и GPO, RDS, СКУД), шлюзы и межсетевые экраны FortiGate, Cisco, Kerio (правила доступа между сетями) и VPN для удалённых сотрудников.</li>
+      <li lang="en">Ran Windows infrastructure (~30 servers, ~150 workstations, Active Directory and GPO, RDS, access control), gateways and firewalls (FortiGate, Cisco, Kerio: access rules between networks) and VPN for remote staff.</li>
+      <li lang="ru">Спроектировал и защитил перед руководством переход со standalone-серверов на отказоустойчивый кластер Hyper-V из 2 узлов с Live Migration и удалённым хранилищем резервных копий: архитектура, расчёты, бюджет.</li>
+      <li lang="en">Designed and defended before management a move from standalone servers to a 2-node Hyper-V failover cluster with Live Migration and offsite backup storage: architecture, sizing and budget.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2><span lang="ru">Домашняя лаборатория</span><span lang="en">Home lab</span></h2>
+  <ul>
+    <li lang="ru">Начинал стенд в AWS, после блокировки оплаты картами РФ перенёс его на Proxmox. Стенд описан кодом (Ansible, Packer, Terraform): GitLab с CI/CD и runner, Vault, Kubernetes, PowerDNS, свой УЦ. На нём пробую новые для себя инструменты, прежде чем применять их в работе.</li>
+    <li lang="en">Started the lab in AWS and moved it to Proxmox after Russian cards stopped being accepted. The lab is described as code (Ansible, Packer, Terraform): GitLab with CI/CD and a runner, Vault, Kubernetes, PowerDNS and my own CA. I use it to try out tools that are new to me before using them at work.</li>
+  </ul>
+</section>
+
+<section class="two-col">
+  <div>
+    <h2><span lang="ru">Образование</span><span lang="en">Education</span></h2>
+    <p lang="ru"><b>Юриспруденция, специалитет</b>, 2010<br><span class="muted">Московский финансово-юридический университет</span></p>
+    <p lang="en"><b>Specialist degree in Law</b>, 2010<br><span class="muted">Moscow University of Finance and Law</span></p>
+    <p lang="ru"><b>Курсы:</b> Linux Basic, Rebrain (2022) · Enterprise Perimeter Protection и основы сетей, «Специалист» при МГТУ им. Баумана (2016–2017)</p>
+    <p lang="en"><b>Courses:</b> Linux Basic, Rebrain (2022) · Enterprise Perimeter Protection and Network Fundamentals, Specialist Training Center at Bauman Moscow State Technical University (2016–2017)</p>
+  </div>
+  <div>
+    <h2><span lang="ru">Языки</span><span lang="en">Languages</span></h2>
+    <p lang="ru"><b>Русский</b>: родной</p>
+    <p lang="en"><b>Russian</b>: native</p>
+    <p lang="ru"><b>Английский</b>: pre-intermediate, аудирование на уровне B1 (EF SET, октябрь 2026); занимаюсь каждый день</p>
+    <p lang="en"><b>English</b>: pre-intermediate, listening B1 (EF SET, Oct 2026); studying daily</p>
+  </div>
+</section>
+
+<footer>
+  <span lang="ru">Обновлено: декабрь 2026</span><span lang="en">Updated: December 2026</span>
+</footer>
+
+<script>
+  (function () {
+    var r = document.documentElement;
+    var titles = { ru: 'Игорь Марченко — DevOps-инженер', en: 'Igor Marchenko — DevOps Engineer' };
+    function setLang(l) { r.dataset.lang = l; r.lang = l; document.title = titles[l]; }
+    setLang(r.dataset.lang);
+    document.getElementById('lang-btn').onclick = function () {
+      var l = r.dataset.lang === 'ru' ? 'en' : 'ru';
+      setLang(l); localStorage.setItem('lang', l);
+    };
+    document.getElementById('theme-btn').onclick = function () {
+      var dark = r.classList.toggle('dark');
+      localStorage.setItem('theme', dark ? 'dark' : 'light');
+    };
+  })();
+</script>
+</body>
+</html>
